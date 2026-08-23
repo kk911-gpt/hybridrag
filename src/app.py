@@ -16,6 +16,7 @@ from sentence_transformers import CrossEncoder
 import streamlit as st
 
 load_dotenv()
+from notion_logger import log_to_notion
 
 os.environ["LANGCHAIN_TRACING_V2"] = os.getenv("LANGCHAIN_TRACING_V2", "false")
 os.environ["LANGCHAIN_API_KEY"] = os.getenv("LANGCHAIN_API_KEY", "")
@@ -156,6 +157,16 @@ Choose from: credit_card, retail_banking, credit_reporting, mortgages_and_loans,
             "debt_collection": "Complaint escalated to compliance team. Collector notified of FDCPA guidelines."
         }
         action = action_map.get(category, "Complaint logged and assigned to general support.")
+
+        # Log to Notion
+        log_to_notion(
+            complaint=state["complaint"],
+            category=category,
+            confidence=state["confidence"],
+            reasoning=state["reasoning"],
+            action_taken=action,
+            reference_number=ref
+        )
         return {**state, "action_taken": action, "reference_number": ref}
 
     def response_agent(state):
@@ -166,7 +177,12 @@ Action taken: {state['action_taken']}
 Reference: {state['reference_number']}
 Write a professional empathetic response in 2-3 sentences mentioning the reference number."""
         response = llm.invoke(prompt)
-        return {**state, "final_response": response.content}
+        response_content = response.content
+    # Remove thinking blocks if present
+        if "<think>" in response_content:
+            response_content = response_content.split("</think>")[-1].strip()
+        return {**state, "final_response": response_content}
+        
 
     graph = StateGraph(ComplaintState)
     graph.add_node("classifier", classifier_agent)
