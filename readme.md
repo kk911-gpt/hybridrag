@@ -115,7 +115,7 @@ Structured output: Category + Confidence + Reasoning
 - Hybrid retrieval combining FAISS + BM25 with normalized score fusion
 - Structured LLM output using Pydantic schema (category, confidence, reasoning)
 - Explainable results — shows retrieved context that influenced the decision
-- Groq-powered inference (llama-3.1-8b-instant)
+- Groq-powered inference (qwen/qwen3.6-27b)
 - Clean Streamlit UI
 
 ---
@@ -158,7 +158,7 @@ hybridrag/
 | FAISS | Vector store for semantic search |
 | BM25 (rank-bm25) | Keyword search |
 | HuggingFace Embeddings | sentence-transformers/all-MiniLM-L6-v2 |
-| Groq API | LLM inference (llama-3.1-8b-instant) |
+| Groq API | LLM inference (qwen/qwen3.6-27b) |
 | Pydantic | Structured output schema |
 | LangChain | LLM pipeline orchestration |
 | Streamlit | Web UI |
@@ -263,7 +263,7 @@ Agent 3 — Response: Writes professional customer-facing reply
 - 💬 Auto-generated professional customer responses
 - 🏷️ Auto-generated reference numbers per complaint
 - 📚 Explainable results — shows retrieved context that influenced the decision
-- ⚡ Groq-powered inference (llama-3.1-8b-instant)
+- ⚡ Groq-powered inference (qwen/qwen3.6-27b)
 - 🖥️ Clean Streamlit UI showing all 3 agent outputs
 
 ---
@@ -299,7 +299,7 @@ hybridrag/
 | BM25 (rank-bm25) | Keyword search |
 | HuggingFace Embeddings | sentence-transformers/all-MiniLM-L6-v2 |
 | LangGraph | Multi-agent pipeline orchestration |
-| Groq API | LLM inference (llama-3.1-8b-instant) |
+| Groq API | LLM inference (qwen/qwen3.6-27b) |
 | Pydantic | Structured output schema |
 | LangChain | LLM pipeline utilities |
 | Streamlit | Web UI |
@@ -371,7 +371,7 @@ streamlit run src/app.py
 - [x] Streaming responses
 - [x]Deploy to Streamlit Cloud
 - [x] Re-ranking layer with cross-encoder
-
+- [x] Evaluation framework — 96% accuracy on 50 held-out test cases
 ---
 
 ## 👩‍💻 Author

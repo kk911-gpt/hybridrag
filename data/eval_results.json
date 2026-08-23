@@ -1,0 +1,357 @@
+{
+  "accuracy": 96.0,
+  "correct": 48,
+  "total": 50,
+  "results": [
+    {
+      "complaint": "My credit card was charged twice for the same purchase at a restaurant",
+      "expected": "credit_card",
+      "predicted": "credit_card",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "I want to dispute a fraudulent charge on my Visa credit card",
+      "expected": "credit_card",
+      "predicted": "credit_card",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "My credit card interest rate was raised without any prior notice",
+      "expected": "credit_card",
+      "predicted": "credit_card",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "I was charged a late fee even though I paid my credit card on time",
+      "expected": "credit_card",
+      "predicted": "credit_card",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "Someone used my credit card number to make unauthorized purchases online",
+      "expected": "credit_card",
+      "predicted": "credit_card",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "My credit card reward points disappeared without any explanation",
+      "expected": "credit_card",
+      "predicted": "credit_card",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "I was denied a credit card despite having an excellent credit score",
+      "expected": "credit_card",
+      "predicted": "credit_card",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "My credit card limit was reduced suddenly without any warning",
+      "expected": "credit_card",
+      "predicted": "credit_card",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "I never received my new credit card but was charged an annual fee",
+      "expected": "credit_card",
+      "predicted": "credit_card",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "The credit card company charged me a foreign transaction fee on a domestic purchase",
+      "expected": "credit_card",
+      "predicted": "credit_card",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "My bank account was charged an overdraft fee even though I had sufficient funds",
+      "expected": "retail_banking",
+      "predicted": "retail_banking",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "Someone made unauthorized withdrawals from my checking account",
+      "expected": "retail_banking",
+      "predicted": "retail_banking",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "My bank froze my account without giving me any explanation",
+      "expected": "retail_banking",
+      "predicted": "retail_banking",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "I was charged excessive monthly maintenance fees on my savings account",
+      "expected": "retail_banking",
+      "predicted": "retail_banking",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "My direct deposit was not credited to my account on time",
+      "expected": "retail_banking",
+      "predicted": "retail_banking",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "The bank charged me ATM fees even though I used an in-network ATM",
+      "expected": "retail_banking",
+      "predicted": "retail_banking",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "My bank closed my account without any prior notice or explanation",
+      "expected": "retail_banking",
+      "predicted": "retail_banking",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "I cannot access my online banking account and the bank is not helping",
+      "expected": "retail_banking",
+      "predicted": "retail_banking",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "My bank charged me a fee for depositing a check that bounced",
+      "expected": "retail_banking",
+      "predicted": "retail_banking",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "The bank made an error and deposited someone else's money into my account then took it back",
+      "expected": "retail_banking",
+      "predicted": "retail_banking",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "There is a debt on my credit report that does not belong to me",
+      "expected": "credit_reporting",
+      "predicted": "debt_collection",
+      "confidence": "high",
+      "correct": false
+    },
+    {
+      "complaint": "My credit report shows a late payment that I never made",
+      "expected": "credit_reporting",
+      "predicted": "credit_reporting",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "An account I closed years ago is still showing as open on my credit report",
+      "expected": "credit_reporting",
+      "predicted": "credit_reporting",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "My credit score dropped significantly for no apparent reason",
+      "expected": "credit_reporting",
+      "predicted": "credit_reporting",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "I found a fraudulent account opened in my name on my credit report",
+      "expected": "credit_reporting",
+      "predicted": "credit_reporting",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "The credit bureau is not responding to my dispute about incorrect information",
+      "expected": "credit_reporting",
+      "predicted": "credit_reporting",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "My credit report shows a bankruptcy that was discharged years ago",
+      "expected": "credit_reporting",
+      "predicted": "credit_reporting",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "A paid off loan is still showing as outstanding on my credit report",
+      "expected": "credit_reporting",
+      "predicted": "credit_reporting",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "My personal information on my credit report is incorrect",
+      "expected": "credit_reporting",
+      "predicted": "credit_reporting",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "The same debt is appearing multiple times on my credit report",
+      "expected": "credit_reporting",
+      "predicted": "credit_reporting",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "My mortgage servicer applied my payment to the wrong account",
+      "expected": "mortgages_and_loans",
+      "predicted": "mortgages_and_loans",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "I was charged excessive fees during my mortgage closing process",
+      "expected": "mortgages_and_loans",
+      "predicted": "mortgages_and_loans",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "My loan servicer is not processing my loan modification request",
+      "expected": "mortgages_and_loans",
+      "predicted": "mortgages_and_loans",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "My mortgage payment increased significantly without any prior notice",
+      "expected": "mortgages_and_loans",
+      "predicted": "mortgages_and_loans",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "I am being threatened with foreclosure even though I am current on payments",
+      "expected": "mortgages_and_loans",
+      "predicted": "mortgages_and_loans",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "My student loan servicer lost my payment and reported me as delinquent",
+      "expected": "mortgages_and_loans",
+      "predicted": "credit_reporting",
+      "confidence": "high",
+      "correct": false
+    },
+    {
+      "complaint": "The interest rate on my adjustable mortgage changed incorrectly",
+      "expected": "mortgages_and_loans",
+      "predicted": "mortgages_and_loans",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "My loan servicer is not providing me with a payoff statement",
+      "expected": "mortgages_and_loans",
+      "predicted": "mortgages_and_loans",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "I was denied a mortgage refinance despite qualifying for lower rates",
+      "expected": "mortgages_and_loans",
+      "predicted": "mortgages_and_loans",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "My escrow account has a shortage and the bank refuses to explain why",
+      "expected": "mortgages_and_loans",
+      "predicted": "mortgages_and_loans",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "A debt collector keeps calling me multiple times a day harassing me",
+      "expected": "debt_collection",
+      "predicted": "debt_collection",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "I am being collected for a debt that is past the statute of limitations",
+      "expected": "debt_collection",
+      "predicted": "debt_collection",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "A debt collector is threatening to sue me for a debt I do not owe",
+      "expected": "debt_collection",
+      "predicted": "debt_collection",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "I sent a cease and desist letter but the debt collector keeps calling",
+      "expected": "debt_collection",
+      "predicted": "debt_collection",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "A collection agency reported a debt to my credit report without notifying me",
+      "expected": "debt_collection",
+      "predicted": "debt_collection",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "The debt collector is contacting my employer about my personal debt",
+      "expected": "debt_collection",
+      "predicted": "debt_collection",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "I am being collected for medical debt that was already paid by my insurance",
+      "expected": "debt_collection",
+      "predicted": "debt_collection",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "A debt collector is using abusive language and threatening me",
+      "expected": "debt_collection",
+      "predicted": "debt_collection",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "I requested debt validation but the collector never provided documentation",
+      "expected": "debt_collection",
+      "predicted": "debt_collection",
+      "confidence": "high",
+      "correct": true
+    },
+    {
+      "complaint": "A debt collector is calling my family members about my personal debt",
+      "expected": "debt_collection",
+      "predicted": "debt_collection",
+      "confidence": "high",
+      "correct": true
+    }
+  ]
+}

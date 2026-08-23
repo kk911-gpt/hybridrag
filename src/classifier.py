@@ -51,7 +51,7 @@ print(f"BM25 ready on {len(complaints)} complaints")
 
 # ---------- LLM ----------
 llm = ChatGroq(
-    model="llama-3.1-8b-instant",
+    model="qwen/qwen3.6-27b",
     groq_api_key=os.getenv("GROQ_API_KEY")
 )
 structured_llm = llm.with_structured_output(ComplaintClassification)

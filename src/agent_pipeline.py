@@ -67,7 +67,7 @@ categories = df_balanced["category"].tolist()
 tokenized = [c.lower().split() for c in complaints]
 bm25 = BM25Okapi(tokenized)
 
-llm = ChatGroq(model="llama-3.1-8b-instant", groq_api_key=os.getenv("GROQ_API_KEY"))
+llm = ChatGroq(model="qwen/qwen3.6-27b", groq_api_key=os.getenv("GROQ_API_KEY"))
 structured_llm = llm.with_structured_output(ClassificationOutput)
 print("Resources loaded!")
 
