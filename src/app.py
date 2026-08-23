@@ -14,6 +14,8 @@ from langchain_huggingface import HuggingFaceEmbeddings
 from rank_bm25 import BM25Okapi
 from sentence_transformers import CrossEncoder
 import streamlit as st
+import time
+
 
 load_dotenv()
 from notion_logger import log_to_notion
@@ -251,7 +253,23 @@ if st.button("Run Agent Pipeline", type="primary"):
 
         st.divider()
         st.subheader("💬 Agent 3 — Customer Response")
-        st.write(result['final_response'])
+
+        # Stream the response token by token
+        response_placeholder = st.empty()
+        full_response = result['final_response']
+
+        # Remove thinking blocks if present
+        if "<think>" in full_response:
+            full_response = full_response.split("</think>")[-1].strip()
+
+        # Simulate streaming by revealing text progressively
+        displayed = ""
+        for char in full_response:
+            displayed += char
+            response_placeholder.markdown(displayed + "▌")
+            import time
+            time.sleep(0.01)
+        response_placeholder.markdown(displayed)
 
         st.divider()
         st.subheader("📚 Retrieved Context (after re-ranking)")

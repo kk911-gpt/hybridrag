@@ -373,6 +373,7 @@ streamlit run src/app.py
 - [x] Re-ranking layer with cross-encoder
 - [x] Evaluation framework — 96% accuracy on 50 held-out test cases
 - [x] Notion MCP integration — real-time complaint logging
+- [x] Streaming responses
 ---
 
 ## 👩‍💻 Author
